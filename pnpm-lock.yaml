@@ -65,10 +65,10 @@ importers:
         version: 4.14.1(playwright-core@1.64.1)
       '@content-collections/core':
         specifier: ^0.15.2
-        version: 0.15.3(typescript@6.0.3)
+        version: 0.15.5(typescript@6.0.3)
       '@content-collections/vite':
         specifier: ^0.3.0
-        version: 0.3.2(@content-collections/core@0.15.3(typescript@6.0.3))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.100.0)(sass@1.100.0)(terser@5.51.3)(yaml@2.9.1))
+        version: 0.3.2(@content-collections/core@0.15.5(typescript@6.0.3))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.100.0)(sass@1.100.0)(terser@5.51.3)(yaml@2.9.1))
       '@eslint/js':
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.14.0(jiti@2.7.0)(supports-color@10.2.2))
@@ -376,8 +376,8 @@ packages:
   '@cloudflare/workers-types@4.20260702.1':
     resolution: {integrity: sha512-mOhf5TUEB1m2vPrxtqoIGfz0fUC9xyxRDx5gWHy5s+OCo6dcV+g7wI1R7gYCMFohhqF/2y2xeKVwMwCJjfn/WA==}
 
-  '@content-collections/core@0.15.3':
-    resolution: {integrity: sha512-0tdMU9I6U1wQWh8/TcKbcSKWOzICujaWFpogltiZ7trDh8q7RSAEmO4QOs4+wrd2QtMgRmOcFgmT7P8iElH3jw==}
+  '@content-collections/core@0.15.5':
+    resolution: {integrity: sha512-4qFEXxm/qIBw2Pokdxu1m/oSCZ8N788S6KHMXI0y/ZWUQF3SoAZisgB7bXcA2Pxb+x9nhlQ9zaRETd5bVbkTkA==}
     peerDependencies:
       typescript: ^5.0.2 || ^6.0.0 || ^7.0.0
 
@@ -6661,7 +6661,7 @@ snapshots:
 
   '@cloudflare/workers-types@4.20260702.1': {}
 
-  '@content-collections/core@0.15.3(typescript@6.0.3)':
+  '@content-collections/core@0.15.5(typescript@6.0.3)':
     dependencies:
       '@11ty/gray-matter': 3.0.0
       '@standard-schema/spec': 1.1.0
@@ -6676,14 +6676,14 @@ snapshots:
       typescript: 6.0.3
       yaml: 2.9.1
 
-  '@content-collections/integrations@0.6.0(@content-collections/core@0.15.3(typescript@6.0.3))':
+  '@content-collections/integrations@0.6.0(@content-collections/core@0.15.5(typescript@6.0.3))':
     dependencies:
-      '@content-collections/core': 0.15.3(typescript@6.0.3)
+      '@content-collections/core': 0.15.5(typescript@6.0.3)
 
-  '@content-collections/vite@0.3.2(@content-collections/core@0.15.3(typescript@6.0.3))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.100.0)(sass@1.100.0)(terser@5.51.3)(yaml@2.9.1))':
+  '@content-collections/vite@0.3.2(@content-collections/core@0.15.5(typescript@6.0.3))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.100.0)(sass@1.100.0)(terser@5.51.3)(yaml@2.9.1))':
     dependencies:
-      '@content-collections/core': 0.15.3(typescript@6.0.3)
-      '@content-collections/integrations': 0.6.0(@content-collections/core@0.15.3(typescript@6.0.3))
+      '@content-collections/core': 0.15.5(typescript@6.0.3)
+      '@content-collections/integrations': 0.6.0(@content-collections/core@0.15.5(typescript@6.0.3))
       vite: 8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.100.0)(sass@1.100.0)(terser@5.51.3)(yaml@2.9.1)
 
   '@cspotcode/source-map-support@0.8.1':
