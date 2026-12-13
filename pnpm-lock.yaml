@@ -137,7 +137,7 @@ importers:
         version: 4.6.1
       skills:
         specifier: ^1.7.0
-        version: 1.7.4
+        version: 1.10.1
       super-sitemap:
         specifier: ^2.0.6
         version: 2.0.6
@@ -4803,6 +4803,9 @@ packages:
   nostics@1.2.0:
     resolution: {integrity: sha512-FGqEfhQjrvo1lL8KFifdTQiNwwQHJxC1jtYE1Rc54qF/jxONUNL+kC9gS1krX8Q65PgrQ5fCqH/I4NhWBvdSqg==}
 
+  nostics@1.4.0:
+    resolution: {integrity: sha512-WjXHOuNuzY3MPKOoCT2zL1Sa3cS2mOUe4o8F94JvBOH2cGfyNItbQmCb2pNHIxoodd5O+vtmmHq7PoSZVGgCHA==}
+
   npm-run-path@5.3.0:
     resolution: {integrity: sha512-ppwTtiJZq0O/ai0z7yfudtBpWIoxM8yE6nHi1X47eFR2EWORqfbu6CnPlNsjeN683eT0qG6H/Pyf9fCcvjnnnQ==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
@@ -5511,8 +5514,8 @@ packages:
     engines: {node: '>= 18.0.0'}
     hasBin: true
 
-  skills@1.7.4:
-    resolution: {integrity: sha512-lHZJksE8UImNAr+LL6unqq7jERjdFw5EJasm17srycwL7rXHGdCmgu1L1ttLxUO9i3rdH+QQig+px0icHqLmRw==}
+  skills@1.10.1:
+    resolution: {integrity: sha512-1MeCSbmkj2h67upAOckv0Wvo22hjnghhJGp7NeBWkmWe0+1Pmmat5apbNd+RfmzpJZHMyD00Ztk+YojglGS6bQ==}
     engines: {node: '>=22.20.0'}
     hasBin: true
 
@@ -11297,6 +11300,8 @@ snapshots:
 
   nostics@1.2.0: {}
 
+  nostics@1.4.0: {}
+
   npm-run-path@5.3.0:
     dependencies:
       path-key: 4.0.0
@@ -12116,8 +12121,9 @@ snapshots:
       got: 13.0.0
       p-limit: 6.2.0
 
-  skills@1.7.4:
+  skills@1.10.1:
     dependencies:
+      nostics: 1.4.0
       tar: 7.5.22
       yaml: 2.9.1
 
