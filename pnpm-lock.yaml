@@ -149,7 +149,7 @@ importers:
         version: 5.61.1(@typescript-eslint/types@8.75.0)
       svelte-check:
         specifier: ^4.7.4
-        version: 4.8.0(picomatch@4.0.7)(svelte@5.61.1(@typescript-eslint/types@8.75.0))(typescript@6.0.3)
+        version: 4.8.1(picomatch@4.0.7)(svelte@5.61.1(@typescript-eslint/types@8.75.0))(typescript@6.0.3)
       tailwindcss:
         specifier: ^4.3.3
         version: 4.3.5
@@ -5760,8 +5760,8 @@ packages:
     resolution: {integrity: sha512-h8kB4mIpxiZKPd8CxxpMjBjGXGYlI5KKAwIFccXxWYJEUO9dVomvVSZGnbWQV1+dN+KJ2kzvsVjpJ+aTrYQ0xg==}
     hasBin: true
 
-  svelte-check@4.8.0:
-    resolution: {integrity: sha512-ODLTE5asl7FuWP3C6pKnsYCaf+oGia/aMTVTFFH4prVHU+CKjKTNekdailb4ct8GWjMJJmacVEmyp7G59NaHdg==}
+  svelte-check@4.8.1:
+    resolution: {integrity: sha512-+EYF9/vsTxIbJypB+1mFz1BU7hCPWphsk+Nl9Ox/x98I6lHvwIdeK6D0mNCUXl2U42BKIpycqvgLWVaMS7zOOg==}
     engines: {node: '>= 18.0.0'}
     hasBin: true
     peerDependencies:
@@ -12396,7 +12396,7 @@ snapshots:
     dependencies:
       '@sveltejs/sv-utils': 0.3.3
 
-  svelte-check@4.8.0(picomatch@4.0.7)(svelte@5.61.1(@typescript-eslint/types@8.75.0))(typescript@6.0.3):
+  svelte-check@4.8.1(picomatch@4.0.7)(svelte@5.61.1(@typescript-eslint/types@8.75.0))(typescript@6.0.3):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@sveltejs/load-config': 0.2.4
